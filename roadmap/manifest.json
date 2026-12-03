@@ -1,0 +1,662 @@
+[
+  {
+    "folder": "1.1-Next.js",
+    "lang": "EN",
+    "title": "Next.js Official Full Documentation (llms-full.txt)",
+    "type": "direct_file",
+    "url": "https://nextjs.org/docs/llms-full.txt",
+    "est_size_mb": 4.52,
+    "description": "Official Next.js App Router & full docs in Markdown for offline/LLM reference"
+  },
+  {
+    "folder": "1.1-Next.js",
+    "lang": "EN",
+    "title": "Kiranism/next-shadcn-dashboard-starter",
+    "type": "git_repo",
+    "url": "https://github.com/Kiranism/next-shadcn-dashboard-starter",
+    "est_size_mb": 5.39,
+    "stars": 7337,
+    "description": "Next.js App Router + shadcn/ui + TanStack Table admin dashboard starter"
+  },
+  {
+    "folder": "1.1-Next.js",
+    "lang": "EN",
+    "title": "vercel/chatbot",
+    "type": "git_repo",
+    "url": "https://github.com/vercel/chatbot",
+    "est_size_mb": 6.23,
+    "stars": 21086,
+    "description": "Official Vercel Next.js streaming AI chatbot template with SSE & tool calling"
+  },
+  {
+    "folder": "1.1-Next.js",
+    "lang": "ZH",
+    "title": "qufei1993/nextjs-learn-cn",
+    "type": "git_repo",
+    "url": "https://github.com/qufei1993/nextjs-learn-cn",
+    "est_size_mb": 4.01,
+    "stars": 367,
+    "description": "Next.js App Router 官方财务 Dashboard 实战中文教程"
+  },
+  {
+    "folder": "1.1-Next.js",
+    "lang": "ZH",
+    "title": "esmadrider/nextjs-tutorial",
+    "type": "git_repo",
+    "url": "https://github.com/esmadrider/nextjs-tutorial",
+    "est_size_mb": 0.19,
+    "stars": 23,
+    "description": "Next.js 全栈开发中文教程与实践笔记"
+  },
+  {
+    "folder": "1.2-React",
+    "lang": "EN",
+    "title": "React Official Documentation Index (llms.txt)",
+    "type": "direct_file",
+    "url": "https://react.dev/llms.txt",
+    "est_size_mb": 2.0,
+    "description": "Official React documentation index for LLM & offline study"
+  },
+  {
+    "folder": "1.2-React",
+    "lang": "EN",
+    "title": "TanStack/table",
+    "type": "git_repo",
+    "url": "https://github.com/TanStack/table",
+    "est_size_mb": 54.75,
+    "stars": 28684,
+    "description": "Headless UI for building powerful tables & datagrids in React/Next.js"
+  },
+  {
+    "folder": "1.2-React",
+    "lang": "EN",
+    "title": "satnaing/shadcn-admin",
+    "type": "git_repo",
+    "url": "https://github.com/satnaing/shadcn-admin",
+    "est_size_mb": 3.68,
+    "stars": 17065,
+    "description": "React + Vite + shadcn/ui + TanStack Table admin dashboard template"
+  },
+  {
+    "folder": "1.2-React",
+    "lang": "EN",
+    "title": "alan2207/bulletproof-react",
+    "type": "git_repo",
+    "url": "https://github.com/alan2207/bulletproof-react",
+    "est_size_mb": 2.2,
+    "stars": 36097,
+    "description": "Production-ready scalable React application architecture & best practices"
+  },
+  {
+    "folder": "1.2-React",
+    "lang": "ZH",
+    "title": "discountry/react",
+    "type": "git_repo",
+    "url": "https://github.com/discountry/react",
+    "est_size_mb": 34.18,
+    "stars": 1372,
+    "description": "React 核心概念与实战中文学习笔记"
+  },
+  {
+    "folder": "2.1-FastAPI",
+    "lang": "EN",
+    "title": "fastapi/full-stack-fastapi-template",
+    "type": "git_repo",
+    "url": "https://github.com/fastapi/full-stack-fastapi-template",
+    "est_size_mb": 7.16,
+    "stars": 46400,
+    "description": "Official FastAPI + SQLModel + PostgreSQL + Docker full-stack template"
+  },
+  {
+    "folder": "2.1-FastAPI",
+    "lang": "EN",
+    "title": "zhanymkanov/fastapi-best-practices",
+    "type": "git_repo",
+    "url": "https://github.com/zhanymkanov/fastapi-best-practices",
+    "est_size_mb": 1.69,
+    "stars": 18371,
+    "description": "FastAPI production best practices, async DB & project structure"
+  },
+  {
+    "folder": "2.1-FastAPI",
+    "lang": "ZH",
+    "title": "ZhangXinNan/fastapi_tutorial",
+    "type": "git_repo",
+    "url": "https://github.com/ZhangXinNan/fastapi_tutorial",
+    "est_size_mb": 1.63,
+    "stars": 64,
+    "description": "《FastAPI Web开发入门、进阶与实战》官方配套源码"
+  },
+  {
+    "folder": "2.1-FastAPI",
+    "lang": "ZH",
+    "title": "sunshang-hl/FastAPI-project",
+    "type": "git_repo",
+    "url": "https://github.com/sunshang-hl/FastAPI-project",
+    "est_size_mb": 0.02,
+    "stars": 64,
+    "description": "FastAPI 中文实战项目集合与后台模板"
+  },
+  {
+    "folder": "2.2-JWT",
+    "lang": "EN",
+    "title": "moeinrezai/FastAPI-Authentication",
+    "type": "git_repo",
+    "url": "https://github.com/moeinrezai/FastAPI-Authentication",
+    "est_size_mb": 38.96,
+    "stars": 14,
+    "description": "FastAPI JWT + Refresh Token + 4-tier RBAC production auth template"
+  },
+  {
+    "folder": "2.2-JWT",
+    "lang": "EN",
+    "title": "fastapi-users/fastapi-users",
+    "type": "git_repo",
+    "url": "https://github.com/fastapi-users/fastapi-users",
+    "est_size_mb": 12.93,
+    "stars": 6269,
+    "description": "Customizable user management & JWT/OAuth2 authentication for FastAPI"
+  },
+  {
+    "folder": "2.2-JWT",
+    "lang": "EN",
+    "title": "apache/casbin-pycasbin",
+    "type": "git_repo",
+    "url": "https://github.com/apache/casbin-pycasbin",
+    "est_size_mb": 0.93,
+    "stars": 1782,
+    "description": "Authorization library supporting ACL, RBAC, ABAC & row/col policies in Python"
+  },
+  {
+    "folder": "2.2-JWT",
+    "lang": "ZH",
+    "title": "JiayuXu0/FastAPI-Template",
+    "type": "git_repo",
+    "url": "https://github.com/JiayuXu0/FastAPI-Template",
+    "est_size_mb": 7.09,
+    "stars": 539,
+    "description": "FastAPI 清洁架构 + JWT 认证 + RBAC 权限控制实战模板"
+  },
+  {
+    "folder": "3.1-CrewAI",
+    "lang": "EN",
+    "title": "CrewAI Official Full Documentation (llms-full.txt)",
+    "type": "direct_file",
+    "url": "https://docs.crewai.com/llms-full.txt",
+    "est_size_mb": 2.0,
+    "description": "Official CrewAI full documentation in Markdown"
+  },
+  {
+    "folder": "3.1-CrewAI",
+    "lang": "EN",
+    "title": "crewAIInc/crewAI-examples",
+    "type": "git_repo",
+    "url": "https://github.com/crewAIInc/crewAI-examples",
+    "est_size_mb": 64.8,
+    "stars": 6162,
+    "description": "Official CrewAI multi-agent examples & workflows"
+  },
+  {
+    "folder": "3.1-CrewAI",
+    "lang": "EN",
+    "title": "crewAIInc/crewAI",
+    "type": "git_repo",
+    "url": "https://github.com/crewAIInc/crewAI",
+    "est_size_mb": 303.67,
+    "stars": 61454,
+    "description": "CrewAI multi-agent orchestration framework & tool integrations"
+  },
+  {
+    "folder": "3.1-CrewAI",
+    "lang": "ZH",
+    "title": "datawhalechina/hello-agents",
+    "type": "git_repo",
+    "url": "https://github.com/datawhalechina/hello-agents",
+    "est_size_mb": 306.35,
+    "stars": 88562,
+    "description": "Datawhale 多智能体系统从零构建中文实战教程"
+  },
+  {
+    "folder": "3.2-LiteLLM",
+    "lang": "EN",
+    "title": "LiteLLM Official Full Documentation (llms-full.txt)",
+    "type": "direct_file",
+    "url": "https://docs.litellm.ai/llms-full.txt",
+    "est_size_mb": 10.17,
+    "description": "Official LiteLLM full documentation for model routing, fallback & cost tracking"
+  },
+  {
+    "folder": "3.2-LiteLLM",
+    "lang": "ZH",
+    "title": "songquanpeng/one-api",
+    "type": "git_repo",
+    "url": "https://github.com/songquanpeng/one-api",
+    "est_size_mb": 15.59,
+    "stars": 37509,
+    "description": "多模型统一接口分发与额度管理网关（中文文档完善，对比 LiteLLM Proxy 架构）"
+  },
+  {
+    "folder": "3.3-Instructor",
+    "lang": "EN",
+    "title": "Instructor Official Documentation Index (llms.txt)",
+    "type": "direct_file",
+    "url": "https://python.useinstructor.com/llms.txt",
+    "est_size_mb": 2.0,
+    "description": "Official Instructor documentation index for structured LLM outputs"
+  },
+  {
+    "folder": "3.3-Instructor",
+    "lang": "EN",
+    "title": "567-labs/instructor",
+    "type": "git_repo",
+    "url": "https://github.com/567-labs/instructor",
+    "est_size_mb": 79.51,
+    "stars": 14168,
+    "description": "Structured outputs for LLMs powered by Pydantic with validation & retries"
+  },
+  {
+    "folder": "3.3-Instructor",
+    "lang": "EN",
+    "title": "pydantic/pydantic-ai",
+    "type": "git_repo",
+    "url": "https://github.com/pydantic/pydantic-ai",
+    "est_size_mb": 485.43,
+    "stars": 21515,
+    "description": "PydanticAI agent framework for type-safe structured LLM applications"
+  },
+  {
+    "folder": "3.3-Instructor",
+    "lang": "ZH",
+    "title": "datawhalechina/llm-universe",
+    "type": "git_repo",
+    "url": "https://github.com/datawhalechina/llm-universe",
+    "est_size_mb": 159.0,
+    "stars": 14369,
+    "description": "Datawhale 面向开发者的 LLM 应用开发与结构化提示词中文教程"
+  },
+  {
+    "folder": "4.1 - SQL Parsing and Optimization Tools",
+    "lang": "EN",
+    "title": "tobymao/sqlglot",
+    "type": "git_repo",
+    "url": "https://github.com/tobymao/sqlglot",
+    "est_size_mb": 49.59,
+    "stars": 9840,
+    "description": "Pure-Python SQL parser, transpiler, AST analyzer, and optimizer"
+  },
+  {
+    "folder": "4.1 - SQL Parsing and Optimization Tools",
+    "lang": "EN",
+    "title": "reata/sqllineage",
+    "type": "git_repo",
+    "url": "https://github.com/reata/sqllineage",
+    "est_size_mb": 9.59,
+    "stars": 1688,
+    "description": "SQL table- and column-level lineage analysis tool in Python"
+  },
+  {
+    "folder": "4.1 - SQL Parsing and Optimization Tools",
+    "lang": "EN",
+    "title": "IBM/text2sql-eval-toolkit",
+    "type": "git_repo",
+    "url": "https://github.com/IBM/text2sql-eval-toolkit",
+    "est_size_mb": 71.59,
+    "stars": 19,
+    "description": "Modular Text-to-SQL evaluation toolkit with sqlglot semantic equivalence"
+  },
+  {
+    "folder": "4.1 - SQL Parsing and Optimization Tools",
+    "lang": "EN",
+    "title": "defog-ai/sql-eval",
+    "type": "git_repo",
+    "url": "https://github.com/defog-ai/sql-eval",
+    "est_size_mb": 1.61,
+    "stars": 743,
+    "description": "Defog open-source Text-to-SQL evaluation framework"
+  },
+  {
+    "folder": "4.1 - SQL Parsing and Optimization Tools",
+    "lang": "ZH",
+    "title": "eosphoros-ai/Awesome-Text2SQL",
+    "type": "git_repo",
+    "url": "https://github.com/eosphoros-ai/Awesome-Text2SQL",
+    "est_size_mb": 0.24,
+    "stars": 3785,
+    "description": "Text-to-SQL 论文、基准测试与中文开源项目汇总"
+  },
+  {
+    "folder": "4.2-Pandas",
+    "lang": "EN",
+    "title": "guipsamora/pandas_exercises",
+    "type": "git_repo",
+    "url": "https://github.com/guipsamora/pandas_exercises",
+    "est_size_mb": 17.42,
+    "stars": 13390,
+    "description": "Hands-on Pandas exercises & solutions across filtering, groupby, apply, merge"
+  },
+  {
+    "folder": "4.2-Pandas",
+    "lang": "EN",
+    "title": "wesm/pydata-book",
+    "type": "git_repo",
+    "url": "https://github.com/wesm/pydata-book",
+    "est_size_mb": 63.73,
+    "stars": 25144,
+    "description": "Official notebooks & datasets for Python for Data Analysis (3rd Ed)"
+  },
+  {
+    "folder": "4.2-Pandas",
+    "lang": "EN",
+    "title": "TomAugspurger/effective-pandas",
+    "type": "git_repo",
+    "url": "https://github.com/TomAugspurger/effective-pandas",
+    "est_size_mb": 12.96,
+    "stars": 1650,
+    "description": "Idiomatic & high-performance Pandas patterns"
+  },
+  {
+    "folder": "4.2-Pandas",
+    "lang": "ZH",
+    "title": "datawhalechina/joyful-pandas",
+    "type": "git_repo",
+    "url": "https://github.com/datawhalechina/joyful-pandas",
+    "est_size_mb": 62.62,
+    "stars": 5228,
+    "description": "Datawhale Pandas 中文系统教程与综合练习题"
+  },
+  {
+    "folder": "4.2-Pandas",
+    "lang": "ZH",
+    "title": "fengdu78/Data-Science-Notes",
+    "type": "git_repo",
+    "url": "https://github.com/fengdu78/Data-Science-Notes",
+    "est_size_mb": 51.4,
+    "stars": 8613,
+    "description": "数据科学中文笔记（含 Pandas/NumPy/可视化/特征工程）"
+  },
+  {
+    "folder": "5.1-ECharts",
+    "lang": "EN",
+    "title": "hustcc/echarts-for-react",
+    "type": "git_repo",
+    "url": "https://github.com/hustcc/echarts-for-react",
+    "est_size_mb": 7.8,
+    "stars": 5013,
+    "description": "Apache ECharts wrapper components for React"
+  },
+  {
+    "folder": "5.1-ECharts",
+    "lang": "EN",
+    "title": "apache/echarts-examples",
+    "type": "git_repo",
+    "url": "https://github.com/apache/echarts-examples",
+    "est_size_mb": 700.98,
+    "stars": 402,
+    "description": "Official Apache ECharts interactive chart examples & option templates"
+  },
+  {
+    "folder": "5.1-ECharts",
+    "lang": "EN",
+    "title": "LinChuang2008/nightmend",
+    "type": "git_repo",
+    "url": "https://github.com/LinChuang2008/nightmend",
+    "est_size_mb": 6.62,
+    "stars": 20,
+    "description": "React 19 + Apache ECharts 6 + FastAPI observability dashboard"
+  },
+  {
+    "folder": "5.1-ECharts",
+    "lang": "ZH",
+    "title": "pyecharts/pyecharts",
+    "type": "git_repo",
+    "url": "https://github.com/pyecharts/pyecharts",
+    "est_size_mb": 97.37,
+    "stars": 15786,
+    "description": "Python ECharts 绑定库，适合 BI Agent 后端直接生成图表配置"
+  },
+  {
+    "folder": "5.1-ECharts",
+    "lang": "ZH",
+    "title": "nichan-13/Echarts-Demo",
+    "type": "git_repo",
+    "url": "https://github.com/nichan-13/Echarts-Demo",
+    "est_size_mb": 0.97,
+    "stars": 574,
+    "description": "ECharts 数据可视化大屏适配与常用业务图表模板"
+  },
+  {
+    "folder": "5.2-Grafana",
+    "lang": "EN",
+    "title": "samber/awesome-prometheus-alerts",
+    "type": "git_repo",
+    "url": "https://github.com/samber/awesome-prometheus-alerts",
+    "est_size_mb": 2.82,
+    "stars": 8279,
+    "description": "Production-ready Prometheus alerting rules for infra, DB & services"
+  },
+  {
+    "folder": "6.2-Causal-Inference",
+    "lang": "EN",
+    "title": "Brady Neal - Introduction to Causal Inference (PDF)",
+    "type": "direct_file",
+    "url": "https://www.bradyneal.com/Introduction_to_Causal_Inference-Dec17_2020-Neal.pdf",
+    "est_size_mb": 0.96,
+    "description": "Free open-source textbook on Causal Inference (DAGs, potential outcomes, DID, IV)"
+  },
+  {
+    "folder": "6.3 - Database and Technology Selection",
+    "lang": "EN",
+    "title": "ClickHouse Official Documentation Index (llms.txt)",
+    "type": "direct_file",
+    "url": "https://clickhouse.com/docs/llms.txt",
+    "est_size_mb": 2.0,
+    "description": "Official ClickHouse documentation index for LLM & offline study"
+  },
+  {
+    "folder": "6.3 - Database and Technology Selection",
+    "lang": "EN",
+    "title": "DuckDB AI Context Full Docs (llms-full.txt)",
+    "type": "direct_file",
+    "url": "https://leonardovida.github.io/duckdb-ai/llms-full.txt",
+    "est_size_mb": 0.29,
+    "description": "DuckDB analytical SQL & AI workflow context documentation"
+  },
+  {
+    "folder": "4.2-Pandas",
+    "lang": "ZH",
+    "title": "forthespada/CS-Books (含《利用Python进行数据分析》等百度网盘链接)",
+    "type": "external_link",
+    "url": "https://github.com/forthespada/CS-Books",
+    "est_size_mb": 0.0,
+    "description": "《利用Python进行数据分析》百度网盘提取码 o5jb / 2hdl；《Python数据分析与挖掘实战》提取码 8qjq"
+  },
+  {
+    "folder": "6.2-Causal-Inference",
+    "lang": "EN",
+    "title": "Causal Inference: What If (Hernan & Robins, Harvard)",
+    "type": "external_link",
+    "url": "https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/",
+    "est_size_mb": 0.0,
+    "description": "Harvard official free online book & datasets for What If"
+  },
+  {
+    "folder": "6.2-Causal-Inference",
+    "lang": "EN",
+    "title": "Causal Inference: The Mixtape (Online Book)",
+    "type": "external_link",
+    "url": "https://mixtape.scunning.com/",
+    "est_size_mb": 0.0,
+    "description": "Scott Cunningham official free HTML edition"
+  },
+  {
+    "folder": "2.1-FastAPI",
+    "lang": "EN",
+    "title": "mjhea0/awesome-fastapi",
+    "type": "git_repo",
+    "url": "https://github.com/mjhea0/awesome-fastapi",
+    "est_size_mb": 5.0,
+    "description": "Curated list of FastAPI ecosystem tools, async DB & SSE"
+  },
+  {
+    "folder": "3.2-LiteLLM",
+    "lang": "EN",
+    "title": "anthropics/anthropic-cookbook",
+    "type": "git_repo",
+    "url": "https://github.com/anthropics/anthropic-cookbook",
+    "est_size_mb": 45.0,
+    "description": "LLM routing, tool use, structured outputs & evaluation recipes"
+  },
+  {
+    "folder": "5.2-Grafana",
+    "lang": "EN",
+    "title": "grafana/grafana-by-example-clickhouse",
+    "type": "git_repo",
+    "url": "https://github.com/grafana/grafana-by-example-clickhouse",
+    "est_size_mb": 15.0,
+    "description": "Official Grafana + ClickHouse + Docker Compose observability stack"
+  },
+  {
+    "folder": "5.2-Grafana",
+    "lang": "EN",
+    "title": "stefanprodan/dockprom",
+    "type": "git_repo",
+    "url": "https://github.com/stefanprodan/dockprom",
+    "est_size_mb": 10.0,
+    "description": "Docker monitoring stack with Prometheus, Grafana, Alertmanager & dashboards"
+  },
+  {
+    "folder": "5.2-Grafana",
+    "lang": "ZH",
+    "title": "yunlzheng/prometheus-book",
+    "type": "git_repo",
+    "url": "https://github.com/yunlzheng/prometheus-book",
+    "est_size_mb": 20.0,
+    "description": "《Prometheus 操作指南》中文开源电子书（含 PromQL 与 Grafana 实战）"
+  },
+  {
+    "folder": "6.1-AB-testing",
+    "lang": "EN",
+    "title": "growthbook/growthbook",
+    "type": "git_repo",
+    "url": "https://github.com/growthbook/growthbook",
+    "est_size_mb": 120.0,
+    "description": "Open-source feature flagging & A/B experimentation platform"
+  },
+  {
+    "folder": "6.1-AB-testing",
+    "lang": "EN",
+    "title": "jgamper/experimentation-resources",
+    "type": "git_repo",
+    "url": "https://github.com/jgamper/experimentation-resources",
+    "est_size_mb": 5.0,
+    "description": "Curated A/B testing papers, books & industry experimentation guides"
+  },
+  {
+    "folder": "6.1-AB-testing",
+    "lang": "EN",
+    "title": "DiogoRibeiro7/abx-next",
+    "type": "git_repo",
+    "url": "https://github.com/DiogoRibeiro7/abx-next",
+    "est_size_mb": 5.0,
+    "description": "A/B testing Python toolkit with CUPED/CUPAC variance reduction & SRM checks"
+  },
+  {
+    "folder": "6.1-AB-testing",
+    "lang": "EN",
+    "title": "matteocourthoud/Blog-Posts",
+    "type": "git_repo",
+    "url": "https://github.com/matteocourthoud/Blog-Posts",
+    "est_size_mb": 40.0,
+    "description": "Hands-on Jupyter notebooks on CUPED, switchbacks & causal experimentation"
+  },
+  {
+    "folder": "6.1-AB-testing",
+    "lang": "ZH",
+    "title": "allenchng/exp-readings",
+    "type": "git_repo",
+    "url": "https://github.com/allenchng/exp-readings",
+    "est_size_mb": 5.0,
+    "description": "大厂实验平台论文与 A/B 测试核心指标阅读清单"
+  },
+  {
+    "folder": "6.2-Causal-Inference",
+    "lang": "EN",
+    "title": "py-why/dowhy",
+    "type": "git_repo",
+    "url": "https://github.com/py-why/dowhy",
+    "est_size_mb": 45.0,
+    "description": "Microsoft/PyWhy DoWhy Python library for causal inference & refutation"
+  },
+  {
+    "folder": "6.2-Causal-Inference",
+    "lang": "EN",
+    "title": "py-why/EconML",
+    "type": "git_repo",
+    "url": "https://github.com/py-why/EconML",
+    "est_size_mb": 60.0,
+    "description": "Microsoft/PyWhy EconML for heterogeneous treatment effects & uplift modeling"
+  },
+  {
+    "folder": "6.2-Causal-Inference",
+    "lang": "EN",
+    "title": "scunning1975/mixtape",
+    "type": "git_repo",
+    "url": "https://github.com/scunning1975/mixtape",
+    "est_size_mb": 25.0,
+    "description": "Causal Inference: The Mixtape official code & datasets"
+  },
+  {
+    "folder": "6.2-Causal-Inference",
+    "lang": "ZH",
+    "title": "Wenzhe-Huang/python-causality-handbook-zh",
+    "type": "git_repo",
+    "url": "https://github.com/Wenzhe-Huang/python-causality-handbook-zh",
+    "est_size_mb": 60.0,
+    "description": "《因果推断：献给求真敢为者》完整中文译本"
+  },
+  {
+    "folder": "6.2-Causal-Inference",
+    "lang": "ZH",
+    "title": "datawhalechina/casual-inference",
+    "type": "git_repo",
+    "url": "https://github.com/datawhalechina/casual-inference",
+    "est_size_mb": 50.0,
+    "description": "Datawhale 因果推断：理论与 Python 实现中文实战项目"
+  },
+  {
+    "folder": "6.3 - Database and Technology Selection",
+    "lang": "EN",
+    "title": "DataTalksClub/data-engineering-zoomcamp",
+    "type": "git_repo",
+    "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+    "est_size_mb": 150.0,
+    "description": "End-to-end data warehouse modeling, OLAP, DuckDB, dbt & streaming"
+  },
+  {
+    "folder": "6.3 - Database and Technology Selection",
+    "lang": "EN",
+    "title": "ClickHouse/examples",
+    "type": "git_repo",
+    "url": "https://github.com/ClickHouse/examples",
+    "est_size_mb": 30.0,
+    "description": "Official ClickHouse analytical queries, schema design & integration examples"
+  },
+  {
+    "folder": "6.3 - Database and Technology Selection",
+    "lang": "EN",
+    "title": "davidgasquez/awesome-duckdb",
+    "type": "git_repo",
+    "url": "https://github.com/davidgasquez/awesome-duckdb",
+    "est_size_mb": 5.0,
+    "description": "Curated DuckDB tools, extensions & analytical architecture resources"
+  },
+  {
+    "folder": "6.3 - Database and Technology Selection",
+    "lang": "ZH",
+    "title": "jaywcjlove/mysql-tutorial",
+    "type": "git_repo",
+    "url": "https://github.com/jaywcjlove/mysql-tutorial",
+    "est_size_mb": 15.0,
+    "description": "MySQL 中文教程与索引优化实战指南"
+  }
+]
